@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beautiful Webpage</title>
+    <style>
+        /* General styles */
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f4f8;
+            color: #333;
+        }
+
+        /* Header styles */
+        header {
+            background: linear-gradient(90deg, #6a11cb, #2575fc);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 1.2em;
+        }
+
+        /* Section styles */
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            color: #2575fc;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            flex: 1 1 250px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+        }
+
+        .card h3 {
+            margin-top: 0;
+            color: #6a11cb;
+        }
+
+        /* Footer styles */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            background: #2575fc;
+            color: white;
+        }
+
+        footer p {
+            margin: 0;
+        }
+
+        /* Button style */
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin-top: 15px;
+            background: #6a11cb;
+            color: white;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background: #2575fc;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Welcome to My Beautiful Webpage</h1>
+        <p>Clean, modern, and fully responsive layout</p>
+        <a href="#services" class="btn">Explore More</a>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Design</h3>
+                <p>Create stunning websites that are fully responsive and modern.</p>
+            </div>
+            <div class="card">
+                <h3>Development</h3>
+                <p>Build fast and reliable web applications with the latest technologies.</p>
+            </div>
+            <div class="card">
+                <h3>SEO & Marketing</h3>
+                <p>Boost your online presence with SEO and digital marketing strategies.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About Us</h2>
+        <p style="text-align:center; font-size:1.2em;">
+            We are a team of passionate developers and designers committed to delivering amazing digital experiences.  
+            Our goal is to make the web more beautiful, functional, and accessible for everyone.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Beautiful Webpage. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
